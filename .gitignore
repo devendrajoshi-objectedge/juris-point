@@ -1,0 +1,8 @@
+.env
+node_modules/
+data/*.tmp
+# Your case data and documents are private. Remove these two lines only if the repo stays private.
+data/
+documents/
+backups/
+restore-safety-*/

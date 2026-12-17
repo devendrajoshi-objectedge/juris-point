@@ -1,0 +1,16 @@
+{
+  "name": "juris-point",
+  "version": "0.3.0",
+  "description": "Juris Point: one workspace for every court, tribunal and authority matter, with AI as counsel.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "user": "node scripts/user.js",
+    "setup-portals": "npm install && npx playwright install chromium"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
